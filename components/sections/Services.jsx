@@ -19,7 +19,7 @@ function LabeledItem({ b, text }) {
   );
 }
 
-const cardTitle = { font: "500 clamp(26px, 2.8vw, 34px)/1.08 var(--display)", letterSpacing: "-0.03em", marginTop: 12 };
+const cardTitle = { font: "400 clamp(26px, 2.8vw, 34px)/1.08 var(--display)", letterSpacing: "-0.01em", marginTop: 12 };
 
 export default function Services({ s, whatsapp, webHref, launchHref, monthly, care }) {
   return (
@@ -156,7 +156,7 @@ export default function Services({ s, whatsapp, webHref, launchHref, monthly, ca
           }}
         >
           <div>
-            <p style={{ font: "500 20px/1.35 var(--display)", letterSpacing: "-0.01em" }}>{s.careNote}</p>
+            <p style={{ font: "400 20px/1.35 var(--display)", letterSpacing: "-0.01em" }}>{s.careNote}</p>
             <p className="muted" style={{ marginTop: 12 }}>
               {s.careRoll}
             </p>

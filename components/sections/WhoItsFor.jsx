@@ -36,8 +36,8 @@ export default function WhoItsFor({ t, forList }) {
           <p
             style={{
               flex: "1 1 260px",
-              font: "500 clamp(24px, 2.6vw, 32px)/1.2 var(--display)",
-              letterSpacing: "-0.02em",
+              font: "400 clamp(24px, 2.6vw, 32px)/1.2 var(--display)",
+              letterSpacing: "-0.01em",
               color: "var(--peach)",
             }}
           >

@@ -46,13 +46,13 @@ export default function Ebook({ e, buyHref }) {
               style={{
                 position: "relative",
                 marginTop: "auto",
-                font: "700 clamp(40px, 5vw, 56px)/0.95 var(--display)",
-                letterSpacing: "-0.05em",
+                font: "400 clamp(40px, 5vw, 56px)/1 var(--display)",
+                letterSpacing: "-0.01em",
               }}
             >
               From Idea
               <br />
-              to <span className="grad-text">Action</span>.
+              to <em className="grad-text">Action</em>.
             </span>
             <span
               style={{ position: "relative", height: 2, width: 56, background: "var(--grad)", margin: "22px 0 16px" }}
@@ -60,7 +60,7 @@ export default function Ebook({ e, buyHref }) {
             <span className="label" style={{ position: "relative", color: "#b9c7d4" }}>
               Clarity · Strategy · Action
             </span>
-            <span style={{ position: "relative", font: "500 15px/1 var(--display)", marginTop: 10 }}>{e.coverBy}</span>
+            <span style={{ position: "relative", font: "400 15px/1 var(--display)", marginTop: 10 }}>{e.coverBy}</span>
           </div>
         </div>
         <div>

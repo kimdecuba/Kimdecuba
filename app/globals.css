@@ -1,5 +1,5 @@
 /* Kim de Cuba — site styles.
-   Colours are Kim's brand palette; fonts: Space Grotesk (headings), IBM Plex Sans (text), IBM Plex Mono (labels). */
+   Colours are Kim's brand palette; fonts: DM Serif Display (headings) and DM Sans (text and labels). */
 
 :root {
   --cream: #f7f2e7;
@@ -21,9 +21,9 @@
   --grad-text: linear-gradient(100deg, #a64f33 10%, #e8a184 100%);
   --shadow: 0 24px 48px -30px rgba(22, 40, 60, 0.45);
   --shadow-lg: 0 40px 80px -40px rgba(22, 40, 60, 0.6);
-  --display: var(--font-display), system-ui, sans-serif;
+  --display: var(--font-serif), Georgia, serif;
   --sans: var(--font-sans), system-ui, sans-serif;
-  --mono: var(--font-mono), ui-monospace, monospace;
+  --mono: var(--font-sans), system-ui, sans-serif;
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
   --gutter: clamp(20px, 4vw, 40px);
 }
@@ -80,6 +80,7 @@ h3,
 h4 {
   font-family: var(--display);
   font-weight: 400;
+  font-synthesis: none;
   margin: 0;
   text-wrap: balance;
 }
@@ -106,8 +107,8 @@ p {
 
 /* ---------- Labels, chips, buttons ---------- */
 .label {
-  font: 500 12px/1.5 var(--mono);
-  letter-spacing: 0.14em;
+  font: 500 11.5px/1.5 var(--mono);
+  letter-spacing: 0.22em;
   text-transform: uppercase;
   color: var(--terra-dk);
 }
@@ -156,7 +157,7 @@ p {
   min-height: 54px;
   padding: 0 28px;
   border-radius: 999px;
-  font: 600 17px/1 var(--display);
+  font: 500 16px/1 var(--sans);
   text-decoration: none;
   border: 1px solid transparent;
   cursor: pointer;
@@ -223,7 +224,7 @@ p {
 .h2 {
   font-size: clamp(38px, 5.4vw, 66px);
   line-height: 1.02;
-  letter-spacing: -0.04em;
+  letter-spacing: -0.01em;
   max-width: 17ch;
 }
 .shead .label {
@@ -242,7 +243,7 @@ p {
 }
 .subhead h3 {
   font-size: clamp(28px, 3.4vw, 42px);
-  letter-spacing: -0.03em;
+  letter-spacing: -0.01em;
   line-height: 1.08;
 }
 .subhead p {
@@ -339,8 +340,8 @@ p {
   border-color: var(--line-light);
 }
 .price {
-  font: 600 clamp(44px, 5vw, 60px)/1 var(--display);
-  letter-spacing: -0.04em;
+  font: 400 clamp(44px, 5vw, 60px)/1 var(--display);
+  letter-spacing: -0.01em;
 }
 .price-note {
   font: 400 12.5px/1.5 var(--mono);
@@ -402,8 +403,8 @@ p {
 }
 .brand b {
   display: block;
-  font: 600 17px/1.1 var(--display);
-  letter-spacing: -0.01em;
+  font: 400 17px/1.1 var(--display);
+  letter-spacing: 0;
 }
 .brand small {
   display: block;
@@ -415,8 +416,9 @@ p {
   display: flex;
   align-items: center;
   gap: 24px;
-  font: 400 13px/1 var(--mono);
-  text-transform: lowercase;
+  font: 500 12px/1 var(--mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
   white-space: nowrap;
 }
 .nav a {
@@ -430,7 +432,6 @@ p {
 .nav a.btn,
 .nav a.btn:hover {
   color: var(--white);
-  text-transform: none;
 }
 .lang {
   display: flex;
@@ -515,8 +516,8 @@ p {
   flex-direction: column;
 }
 .mmenu nav a {
-  font: 500 clamp(30px, 8vw, 44px)/1.15 var(--display);
-  letter-spacing: -0.03em;
+  font: 400 clamp(30px, 8vw, 44px)/1.15 var(--display);
+  letter-spacing: -0.01em;
   text-decoration: none;
   padding: 12px 0;
   border-bottom: 1px solid var(--line);
@@ -546,10 +547,10 @@ p {
   }
 }
 .hero h1 {
-  font-weight: 700;
-  font-size: clamp(54px, 9vw, 124px);
-  line-height: 0.94;
-  letter-spacing: -0.055em;
+  font-weight: 400;
+  font-size: clamp(54px, 8.6vw, 118px);
+  line-height: 1;
+  letter-spacing: -0.01em;
   margin: 24px 0 0;
 }
 .hero h1 .dot {
@@ -614,9 +615,9 @@ p {
 }
 .orbit text {
   font:
-    500 10.5px var(--font-mono),
-    monospace;
-  letter-spacing: 2.6px;
+    500 10px var(--font-sans),
+    sans-serif;
+  letter-spacing: 1.4px;
   text-transform: uppercase;
   fill: var(--terra-dk);
 }
@@ -647,8 +648,8 @@ p {
   border-radius: 16px;
   padding: 14px 18px;
   box-shadow: var(--shadow-lg);
-  font: 500 clamp(15px, 1.6vw, 18px)/1.2 var(--display);
-  letter-spacing: -0.01em;
+  font: 400 clamp(15px, 1.6vw, 18px)/1.2 var(--display);
+  letter-spacing: 0;
   animation: float 7s ease-in-out infinite;
 }
 @keyframes float {
@@ -674,8 +675,8 @@ p {
   gap: 28px;
   padding-right: 28px;
   white-space: nowrap;
-  font: 500 clamp(20px, 2.4vw, 30px)/1 var(--display);
-  letter-spacing: -0.02em;
+  font: 400 clamp(20px, 2.4vw, 30px)/1 var(--display);
+  letter-spacing: -0.01em;
   color: var(--navy);
 }
 .band i {
@@ -694,8 +695,8 @@ p {
   text-align: center;
 }
 .statement p.big {
-  font: 500 clamp(32px, 4.8vw, 60px)/1.12 var(--display);
-  letter-spacing: -0.035em;
+  font: 400 clamp(32px, 4.8vw, 60px)/1.12 var(--display);
+  letter-spacing: -0.01em;
   max-width: 22ch;
   margin: 22px auto 0;
 }
@@ -755,7 +756,7 @@ p {
 .step h3 {
   font-size: 22px;
   font-weight: 500;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.01em;
   margin: 14px 0 10px;
 }
 .step p {
@@ -810,7 +811,7 @@ p {
 .cta-panel h2 {
   font-size: clamp(34px, 5vw, 64px);
   line-height: 1.04;
-  letter-spacing: -0.04em;
+  letter-spacing: -0.01em;
   max-width: 20ch;
   margin-top: 20px;
 }
@@ -881,8 +882,8 @@ a.tile:hover {
   gap: 18px;
   cursor: pointer;
   text-align: left;
-  font: 500 clamp(17px, 1.7vw, 20px)/1.35 var(--display);
-  letter-spacing: -0.01em;
+  font: 400 clamp(17px, 1.7vw, 20px)/1.35 var(--display);
+  letter-spacing: 0;
   color: var(--navy);
 }
 .faq-item .sign {
@@ -920,7 +921,7 @@ a.tile:hover {
   background: var(--navy);
   color: var(--cream);
   text-decoration: none;
-  font: 600 15px/1 var(--display);
+  font: 500 15px/1 var(--sans);
   box-shadow: 0 18px 40px -14px rgba(22, 40, 60, 0.7);
   transition: transform 0.35s var(--ease);
 }
@@ -996,4 +997,11 @@ a.tile:hover {
     right: 12px;
     bottom: 18px;
   }
+}
+/* Accent words in headings use the serif italic, as in the original design. */
+h1 .grad-text,
+h2 .grad-text,
+.serif-accent .grad-text {
+  font-style: italic;
+  padding-right: 0.06em;
 }

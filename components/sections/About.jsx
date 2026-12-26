@@ -34,8 +34,8 @@ export default function About({ t, pillarWords }) {
           <p
             className="grad-text rv-load d3"
             style={{
-              font: "600 clamp(24px, 2.8vw, 34px)/1.2 var(--display)",
-              letterSpacing: "-0.03em",
+              font: "400 clamp(24px, 2.8vw, 34px)/1.2 var(--display)",
+              letterSpacing: "-0.01em",
               marginTop: 26,
               display: "inline-block",
             }}
@@ -47,7 +47,7 @@ export default function About({ t, pillarWords }) {
           </p>
           <div className="chips rv-load d3" style={{ marginTop: 28 }}>
             {pillarWords.map((w, i) => (
-              <span className="chip" key={i} style={{ font: "500 16px/1 var(--display)", padding: "12px 20px" }}>
+              <span className="chip" key={i} style={{ font: "400 16px/1 var(--display)", padding: "12px 20px" }}>
                 <span className="label" style={{ fontSize: 11 }}>
                   0{i + 1}
                 </span>

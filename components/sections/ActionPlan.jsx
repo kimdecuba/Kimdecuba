@@ -26,8 +26,8 @@ export default function ActionPlan({ t, outlineList, planTop, planSteps }) {
           </div>
           <p
             style={{
-              font: "500 clamp(21px, 2.3vw, 27px)/1.3 var(--display)",
-              letterSpacing: "-0.02em",
+              font: "400 clamp(21px, 2.3vw, 27px)/1.3 var(--display)",
+              letterSpacing: "-0.01em",
               marginTop: 32,
               maxWidth: "30ch",
             }}
@@ -50,7 +50,7 @@ export default function ActionPlan({ t, outlineList, planTop, planSteps }) {
           >
             <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between", gap: 16 }}>
               <div>
-                <p style={{ font: "600 clamp(22px, 2.3vw, 27px)/1.1 var(--display)", letterSpacing: "-0.02em" }}>
+                <p style={{ font: "400 clamp(22px, 2.3vw, 27px)/1.1 var(--display)", letterSpacing: "-0.01em" }}>
                   {t.docTitle}
                 </p>
                 <p className="price-note" style={{ marginTop: 8 }}>
