@@ -84,8 +84,10 @@ export default function Site({ page = "home" }) {
 
   return (
     <>
-      <Header t={t} s={s} e={e} onMenu={onMenu} {...langProps} />
-      {menu && <MobileMenu t={t} s={s} e={e} onMenu={onMenu} {...langProps} />}
+      <Header t={t} s={s} e={e} bookHref={bookHref} bookTarget={bookTarget} onMenu={onMenu} {...langProps} />
+      {menu && (
+        <MobileMenu t={t} s={s} e={e} bookHref={bookHref} bookTarget={bookTarget} onMenu={onMenu} {...langProps} />
+      )}
       {page === "home" && (
         <>
           <Hero {...book} />

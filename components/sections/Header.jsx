@@ -2,7 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import markImg from "@/assets/images/kim-de-cuba-mark.png";
 
-export default function Header({ t, s, e, lang, onEn, onEs, onMenu }) {
+export default function Header({ t, s, e, bookHref, bookTarget, lang, onEn, onEs, onMenu }) {
   return (
     <header className="header">
       <div className="bar">
@@ -28,7 +28,7 @@ export default function Header({ t, s, e, lang, onEn, onEs, onMenu }) {
               ES
             </button>
           </span>
-          <a className="btn btn-primary btn-sm" href="#book">
+          <a className="btn btn-primary btn-sm" href={bookHref} target={bookTarget} rel="noopener">
             {t.navBook}
           </a>
         </nav>

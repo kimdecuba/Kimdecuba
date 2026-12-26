@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-export default function MobileMenu({ t, s, e, lang, onMenu, onEn, onEs }) {
+export default function MobileMenu({ t, s, e, bookHref, bookTarget, lang, onMenu, onEn, onEs }) {
   return (
     <div className="mmenu">
       <div className="top">
@@ -37,7 +37,7 @@ export default function MobileMenu({ t, s, e, lang, onMenu, onEn, onEs }) {
           ES
         </button>
       </span>
-      <a className="btn btn-primary btn-block" href="#book" onClick={onMenu}>
+      <a className="btn btn-primary btn-block" href={bookHref} target={bookTarget} rel="noopener" onClick={onMenu}>
         {t.navBook}
       </a>
     </div>

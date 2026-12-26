@@ -17,7 +17,7 @@ Built with [Next.js](https://nextjs.org) and exported as a static site, hosted o
 | Colours, global styles and animations | `app/globals.css` (brand colours are the variables at the top) |
 | Browser tab icon | `app/icon.png` |
 
-To send the **Book** buttons to an online booking page (e.g. Calendly), set `bookingUrl` in `site.config.js`. When it is empty, the buttons open an email to `contactEmail`.
+To send the **Book** buttons to an online booking page (currently a Google Calendar appointment schedule), set `bookingUrl` in `site.config.js`. When it is empty, the buttons open an email to `contactEmail`.
 
 ## Running it locally
 
