@@ -19,9 +19,63 @@ function LabeledItem({ b, text }) {
   );
 }
 
+// A small decorative dashboard drawing in the brand colours.
+function DashPreview() {
+  const bars = [38, 52, 44, 66, 58, 80, 72];
+  return (
+    <div
+      aria-hidden="true"
+      style={{
+        marginTop: 28,
+        borderRadius: 16,
+        background: "var(--navy)",
+        padding: 18,
+        display: "grid",
+        gridTemplateColumns: "1fr 1fr",
+        gap: 10,
+        boxShadow: "var(--shadow)",
+      }}
+    >
+      {[
+        ["72%", "rgba(232,161,132,0.9)"],
+        ["+18", "rgba(247,242,231,0.9)"],
+      ].map(([v, c], i) => (
+        <div key={i} style={{ background: "rgba(247,242,231,0.07)", borderRadius: 10, padding: "10px 12px" }}>
+          <div style={{ height: 5, width: "50%", borderRadius: 3, background: "rgba(247,242,231,0.2)" }} />
+          <div style={{ font: "400 24px/1.2 var(--display)", color: c, marginTop: 8 }}>{v}</div>
+        </div>
+      ))}
+      <div
+        style={{
+          gridColumn: "1 / -1",
+          background: "rgba(247,242,231,0.07)",
+          borderRadius: 10,
+          padding: "12px 12px 10px",
+          display: "flex",
+          alignItems: "flex-end",
+          gap: 8,
+          height: 96,
+        }}
+      >
+        {bars.map((h, i) => (
+          <span
+            key={i}
+            style={{
+              flex: 1,
+              height: h + "%",
+              borderRadius: "4px 4px 2px 2px",
+              background: i === bars.length - 2 ? "var(--grad)" : "rgba(247,242,231,0.22)",
+            }}
+          />
+        ))}
+      </div>
+    </div>
+  );
+}
+
 const cardTitle = { font: "400 clamp(26px, 2.8vw, 34px)/1.08 var(--display)", letterSpacing: "-0.01em", marginTop: 12 };
 
-export default function Services({ s, whatsapp, webHref, launchHref, monthly, care }) {
+export default function Services({ s, whatsapp, webHref, dashHref, launchHref, monthly, care }) {
   return (
     <section id="services" className="section">
       <div className="wrap">
@@ -179,6 +233,66 @@ export default function Services({ s, whatsapp, webHref, launchHref, monthly, ca
             </div>
           </div>
         </div>
+
+        {/* Business dashboards */}
+        <div className="subhead">
+          <h3>{s.dash.h}</h3>
+          <p>{s.dash.p}</p>
+        </div>
+        <article
+          className="card rv"
+          style={{
+            padding: "clamp(28px, 4vw, 48px)",
+            display: "grid",
+            gap: "clamp(28px, 4vw, 56px)",
+            gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 280px), 1fr))",
+          }}
+        >
+          <div style={{ display: "flex", flexDirection: "column" }}>
+            <p className="label">{s.dash.tier}</p>
+            <h4 style={cardTitle}>{s.dash.name}</h4>
+            <p className="muted" style={{ marginTop: 10 }}>
+              {s.dash.who}
+            </p>
+            <div style={{ margin: "22px 0 6px" }}>
+              <span className="price" style={{ fontSize: "clamp(32px, 3.4vw, 42px)" }}>
+                {s.dash.price}
+              </span>
+              <span className="price-note" style={{ display: "block", marginTop: 8 }}>
+                {s.dash.priceNote}
+              </span>
+            </div>
+            <a
+              className="btn btn-primary"
+              href={dashHref}
+              target="_blank"
+              rel="noopener"
+              style={{ marginTop: 18, alignSelf: "flex-start" }}
+            >
+              <WhatsApp size={18} /> {s.pkgCta}
+            </a>
+            <DashPreview />
+          </div>
+          <div>
+            <p className="label">{s.dash.showH}</p>
+            <div style={{ marginTop: 6 }}>
+              {s.dash.show.map((text, i) => (
+                <CheckRow key={i}>{text}</CheckRow>
+              ))}
+            </div>
+          </div>
+          <div>
+            <p className="label">{s.dash.incH}</p>
+            <div style={{ marginTop: 6 }}>
+              {s.dash.inc.map((text, i) => (
+                <CheckRow key={i}>{text}</CheckRow>
+              ))}
+            </div>
+            <p className="muted" style={{ fontSize: 14.5, marginTop: 14 }}>
+              {s.dash.note}
+            </p>
+          </div>
+        </article>
 
         {/* Social media packages */}
         <div className="subhead">

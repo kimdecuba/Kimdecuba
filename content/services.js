@@ -1,11 +1,11 @@
-// Text for the Services section (websites, Website Care and social media), in English and Spanish.
+// Text for the Services section (websites, Website Care, business dashboards and social media), in English and Spanish.
 export const SERVICES = {
   "en": {
     "navServices": "Services",
     "svcK": "Services",
     "svcHa": "Websites & social media,",
     "svcHb": "built for you.",
-    "svcIntro": "Ready for more hands-on help? I build websites for clients and take care of your social media, so your business looks professional online and stays active where your customers are.",
+    "svcIntro": "Ready for more hands-on help? I build websites and business dashboards for clients and take care of your social media, so your business looks professional online and stays active where your customers are.",
     "webTier": "Website creation",
     "webH": "Website Starter Package",
     "webP": "A professionally designed website for small businesses and entrepreneurs who want to establish their online presence.",
@@ -141,6 +141,34 @@ export const SERVICES = {
       "Domain and hosting renewal fees",
       "Paid third-party software subscriptions"
     ],
+    "dash": {
+      "tier": "Business dashboards",
+      "name": "Business Dashboard",
+      "h": "Business Dashboards",
+      "p": "All your important numbers in one place. I build a clear, easy-to-read dashboard that shows how your business is doing, so you can make decisions without digging through spreadsheets and apps.",
+      "who": "For business owners who want to see sales, bookings, customers or social media results at a glance.",
+      "price": "Custom quote",
+      "priceNote": "Price depends on your data sources and how many views you need",
+      "showH": "What it can show",
+      "show": [
+        "Sales and income over time",
+        "Bookings and appointments",
+        "Customers and leads",
+        "Expenses and profit overview",
+        "Social media and website results",
+        "Goals and progress tracking"
+      ],
+      "incH": "What's included",
+      "inc": [
+        "A short call to choose the numbers that matter most to you",
+        "Dashboard design in your brand colours",
+        "Connection to your existing tools, such as spreadsheets, booking or sales systems",
+        "Charts and summaries that are easy to understand",
+        "Works on computer, tablet and phone",
+        "A walkthrough so you know how to use and read it"
+      ],
+      "note": "Paid software subscriptions and accounts for third-party tools are not included."
+    },
     "smH": "Social media packages",
     "smP": "From launching your brand from scratch to managing your accounts every month. Choose the level of support that fits where your business is right now.",
     "pkgCta": "Ask on WhatsApp",
@@ -323,7 +351,7 @@ export const SERVICES = {
     "svcK": "Servicios",
     "svcHa": "Sitios web y redes sociales,",
     "svcHb": "hechos para ti.",
-    "svcIntro": "¿Listo para un apoyo más práctico? Creo sitios web para clientes y me encargo de tus redes sociales, para que tu negocio se vea profesional en línea y se mantenga activo donde están tus clientes.",
+    "svcIntro": "¿Listo para un apoyo más práctico? Creo sitios web y dashboards de negocio para clientes y me encargo de tus redes sociales, para que tu negocio se vea profesional en línea y se mantenga activo donde están tus clientes.",
     "webTier": "Creación de sitios web",
     "webH": "Paquete Web Inicial",
     "webP": "Un sitio web de diseño profesional para pequeñas empresas y emprendedores que quieren establecer su presencia en línea.",
@@ -459,6 +487,34 @@ export const SERVICES = {
       "Renovación de dominio y hosting",
       "Suscripciones pagas de software de terceros"
     ],
+    "dash": {
+      "tier": "Dashboards de negocio",
+      "name": "Dashboard de Negocio",
+      "h": "Dashboards de Negocio",
+      "p": "Todos tus números importantes en un solo lugar. Creo un dashboard claro y fácil de leer que muestra cómo va tu negocio, para que puedas tomar decisiones sin buscar entre hojas de cálculo y aplicaciones.",
+      "who": "Para dueños de negocio que quieren ver ventas, reservas, clientes o resultados de redes sociales de un vistazo.",
+      "price": "Cotización personalizada",
+      "priceNote": "El precio depende de tus fuentes de datos y de cuántas vistas necesitas",
+      "showH": "Lo que puede mostrar",
+      "show": [
+        "Ventas e ingresos a lo largo del tiempo",
+        "Reservas y citas",
+        "Clientes y prospectos",
+        "Resumen de gastos y ganancias",
+        "Resultados de redes sociales y sitio web",
+        "Metas y seguimiento del progreso"
+      ],
+      "incH": "Qué incluye",
+      "inc": [
+        "Una llamada corta para elegir los números que más te importan",
+        "Diseño del dashboard con los colores de tu marca",
+        "Conexión con tus herramientas actuales, como hojas de cálculo, sistemas de reservas o de ventas",
+        "Gráficos y resúmenes fáciles de entender",
+        "Funciona en computadora, tablet y teléfono",
+        "Una explicación guiada para que sepas usarlo e interpretarlo"
+      ],
+      "note": "No incluye suscripciones de software pagas ni cuentas de herramientas de terceros."
+    },
     "smH": "Paquetes de redes sociales",
     "smP": "Desde lanzar tu marca desde cero hasta gestionar tus cuentas cada mes. Elige el nivel de apoyo que se ajusta a donde está tu negocio ahora.",
     "pkgCta": "Consultar por WhatsApp",

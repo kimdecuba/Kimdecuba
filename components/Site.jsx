@@ -106,6 +106,7 @@ export default function Site({ page = "home" }) {
             s={s}
             whatsapp={whatsapp}
             webHref={waWith(s.webH)}
+            dashHref={waWith(s.dash.name)}
             launchHref={waWith(s.launch.name)}
             monthly={s.monthly.map((m, i) => ({ ...m, dark: PKG_DARK[i], href: waWith(m.name) }))}
             care={s.care.map((c, i) => ({ ...c, dark: CARE_DARK[i], href: waWith(c.tier + " " + c.name) }))}
